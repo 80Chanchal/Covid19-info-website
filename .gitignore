@@ -1,0 +1,18 @@
+# IDE/Editor folders
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment files
+.env
+*.log
+
+# Database credentials
+config.php
